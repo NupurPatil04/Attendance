@@ -1,0 +1,41 @@
+name: smart_attendance
+description: A smart attendance management app (Phase 1)
+publish_to: 'none'
+version: 0.1.0+1
+environment:
+  sdk: '>=2.19.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.5
+
+  flutter_riverpod: ^2.3.6
+  firebase_core: ^2.11.0
+  firebase_auth: ^4.6.0
+  google_sign_in: ^6.1.0
+  flutter_svg: ^2.1.2
+  cloud_firestore: ^4.8.0
+  camera: ^0.11.0
+  # Use a local stub for qr_code_scanner during builds to avoid native plugin namespace issues
+  qr_code_scanner:
+    path: ./packages/qr_code_scanner
+  google_ml_kit: ^0.20.0
+  tflite_flutter: ^0.11.0
+  fl_chart: ^1.1.1
+  firebase_messaging: ^14.5.0
+  speech_to_text: ^7.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  integration_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
+    - assets/models/

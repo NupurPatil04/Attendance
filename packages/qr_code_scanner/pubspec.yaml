@@ -1,0 +1,8 @@
+name: qr_code_scanner
+description: Local stub for qr_code_scanner used during CI/builds
+version: 0.0.1
+environment:
+  sdk: '>=2.19.0 <4.0.0'
+
+flutter:
+  # No native platforms - this is a Dart-only stub used for local builds/tests.
